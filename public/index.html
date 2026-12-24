@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WeatherScope · Clima y noticias</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>WeatherScope</h1>
+      <div class="controles">
+        <label for="selectorCiudad"
+          ><strong>Selecciona una ciudad:</strong></label
+        >
+        <select id="selectorCiudad">
+          <option value="Tijuana">Tijuana</option>
+          <option value="Buenos Aires">Buenos Aires</option>
+          <option value="Denpasar">Denpasar</option>
+          <option value="Beijing">Beijing</option>
+          <option value="Tokyo">Tokyo</option>
+        </select>
+      </div>
+    </header>
+
+    <main>
+      <div class="botones">
+        <button id="btnClima">Consultar clima</button>
+        <button id="btnNoticias">Leer noticias</button>
+        <button id="btnImagen">Ver foto</button>
+      </div>
+
+      <div class="resultados">
+        <section id="clima" class="tarjeta" aria-live="polite">
+          <p>La previsión del tiempo aparecerá aquí...</p>
+        </section>
+
+        <section id="noticias" class="tarjeta" aria-live="polite">
+          <p>Las noticias recientes aparecerán aquí...</p>
+        </section>
+
+        <section id="imagen" class="tarjeta" aria-live="polite">
+          <p>La fotografía de la ciudad aparecerá aquí...</p>
+        </section>
+      </div>
+    </main>
+
+    <dialog id="foto"><button type="button" class="cerrar-modal" aria-label="Cerrar foto">×</button><img alt=""></dialog>
+    <footer>Datos de <a href="https://www.weatherapi.com/">WeatherAPI</a>, <a href="https://newsdata.io/">NewsData.io</a> y <a href="https://www.pexels.com/">Pexels</a></footer>
+    <script src="script.js" defer></script>
+  </body>
+</html>
+
