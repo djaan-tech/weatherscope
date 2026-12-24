@@ -15,6 +15,13 @@ body {
   align-items: center;
 }
 
+.brand {
+  align-self: flex-start;
+  width: clamp(112px, 11vw, 142px);
+  height: auto;
+  margin: 4px 0 20px max(0px, calc(5vw - 20px));
+}
+
 header {
   text-align: center;
   margin-bottom: 20px;
