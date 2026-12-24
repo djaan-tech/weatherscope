@@ -30,9 +30,11 @@ Se necesita Node.js 24. No hay dependencias externas de npm.
 4. Prueba los tres botones. Sin claves puedes verificar el estado de servicio pendiente de configurar.
 5. Ejecuta `npm test` para comprobar los contratos con respuestas simuladas, sin consumir cuota.
 
-### Vercel
+### Despliegue automático
 
-Importa el repositorio como proyecto sin framework, con la raíz del repositorio como directorio de trabajo. [La configuración](vercel.json) sirve los archivos de `public/` y la función de `api/` atiende las consultas. Añade las tres variables privadas en el entorno de despliegue y vuelve a desplegar si cambian.
+Cada cambio enviado a `main` en GitHub inicia un despliegue de producción en Vercel. [La configuración](vercel.json) sirve los archivos de `public/` y la función de `api/` atiende las consultas. Las tres claves se gestionan como secretos de producción en Vercel. Si cambias una clave, vuelve a desplegar para aplicar el nuevo valor.
+
+Para comprobar la publicación, compara el commit de GitHub con el despliegue marcado como `Ready` y prueba los tres botones de una ciudad.
 
 ## Enlaces
 
