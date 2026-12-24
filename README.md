@@ -4,6 +4,8 @@
 
 Una práctica para explorar una ciudad a través del tiempo, las noticias locales en español y una fotografía. Permite consultar por separado Tijuana, Buenos Aires, Denpasar, Beijing y Tokyo.
 
+[Abrir la demo en Vercel](https://weatherscope-delta.vercel.app/)
+
 ## Problema
 
 WeatherAPI, NewsData.io y Pexels usan distintos mecanismos de autenticación y devuelven estructuras JSON diferentes. Hacer las tres peticiones desde el navegador expondría las claves a cada visitante.
