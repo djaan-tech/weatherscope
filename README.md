@@ -4,7 +4,7 @@
 
 Una práctica para explorar una ciudad a través del tiempo, las noticias locales en español y una fotografía. Permite consultar por separado Tijuana, Buenos Aires, Denpasar, Beijing y Tokyo.
 
-[Abrir la demo en Vercel](https://weatherscope-delta.vercel.app/)
+[Abrir la demo en Vercel](https://djaan-weatherscope.vercel.app/)
 
 ## Problema
 
